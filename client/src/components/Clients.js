@@ -5,7 +5,7 @@ const Clients = () => {
   const [clients, setClients] = useState([]);
 
   useEffect(() => {
-    axios.get('http://localhost:5000/api/clients')
+    axios.get('https://fullstack-task-27ck.onrender.com/api/clients')
       .then(res => setClients(res.data))
       .catch(err => console.log(err));
   }, []);

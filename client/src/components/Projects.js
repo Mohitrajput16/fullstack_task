@@ -6,7 +6,7 @@ const Projects = () => {
 
   useEffect(() => {
     // Replace URL with your backend URL later
-    axios.get('http://localhost:5000/api/projects')
+    axios.get('https://fullstack-task-27ck.onrender.com/api/projects')
       .then(res => setProjects(res.data))
       .catch(err => console.log(err));
   }, []);

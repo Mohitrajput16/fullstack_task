@@ -11,7 +11,7 @@ const ContactForm = () => {
   const handleSubmit = async (e) => {
     e.preventDefault();
     try {
-      await axios.post('http://localhost:5000/api/contact', formData);
+      await axios.post('https://fullstack-task-27ck.onrender.com/api/contact', formData);
       alert('Request Sent Successfully!');
       setFormData({ fullName: '', email: '', mobile: '', city: '' });
     } catch (err) {

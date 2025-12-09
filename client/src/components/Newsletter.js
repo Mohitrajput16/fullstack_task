@@ -7,7 +7,7 @@ const Newsletter = () => {
   const handleSubscribe = async () => {
     if(!email) return alert("Please enter email");
     try {
-      await axios.post('http://localhost:5000/api/subscribe', { email });
+      await axios.post('https://fullstack-task-27ck.onrender.com/api/subscribe', { email });
       alert('Subscribed!');
       setEmail('');
     } catch (err) {

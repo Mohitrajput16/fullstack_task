@@ -21,26 +21,26 @@ const Admin = () => {
   }, []);
 
   const fetchContacts = async () => {
-    const res = await axios.get('http://localhost:5000/api/contact');
+    const res = await axios.get('https://fullstack-task-27ck.onrender.com/api/contact');
     setContacts(res.data);
   };
 
   const fetchSubscribers = async () => {
-    const res = await axios.get('http://localhost:5000/api/subscribers');
+    const res = await axios.get('https://fullstack-task-27ck.onrender.com/api/subscribers');
     setSubscribers(res.data);
   };
 
   // Handlers for Forms
   const handleProjectSubmit = async (e) => {
     e.preventDefault();
-    await axios.post('http://localhost:5000/api/projects', projectForm);
+    await axios.post('https://fullstack-task-27ck.onrender.com/api/projects', projectForm);
     alert('Project Added!');
     setProjectForm({ name: '', description: '', imageUrl: '' });
   };
 
   const handleClientSubmit = async (e) => {
     e.preventDefault();
-    await axios.post('http://localhost:5000/api/clients', clientForm);
+    await axios.post('https://fullstack-task-27ck.onrender.com/api/clients', clientForm);
     alert('Client Added!');
     setClientForm({ name: '', description: '', designation: '', imageUrl: '' });
   };
